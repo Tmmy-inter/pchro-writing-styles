@@ -1,0 +1,33 @@
+{
+  "name": "life-chapter-writer",
+  "version": "1.1.0",
+  "language": "en",
+  "fiction_notice": "Fiction inspired by your memories",
+  "styles": [
+    {"id":"shakespeare","display_name":"William Shakespeare","descriptor":"Dramatic verse, extended imagery and emotional turns","skill":"styles/life-chapter-shakespeare/SKILL.md","reference":"references/shakespeare.md"},
+    {"id":"mark_twain","display_name":"Mark Twain","descriptor":"Conversational mischief, deadpan humour and comic reversals","skill":"styles/life-chapter-mark-twain/SKILL.md","reference":"references/mark-twain.md"},
+    {"id":"tolstoy","display_name":"Leo Tolstoy","descriptor":"Psychological depth, lived detail and the movement of time","skill":"styles/life-chapter-tolstoy/SKILL.md","reference":"references/tolstoy.md"},
+    {"id":"jane_austen","display_name":"Jane Austen","descriptor":"Free indirect thought, social observation and measured irony","skill":"styles/life-chapter-jane-austen/SKILL.md","reference":"references/jane-austen.md"},
+    {"id":"charles_dickens","display_name":"Charles Dickens","descriptor":"Vivid character, animated surroundings and warm comic humanity","skill":"styles/life-chapter-charles-dickens/SKILL.md","reference":"references/charles-dickens.md"},
+    {"id":"edgar_allan_poe","display_name":"Edgar Allan Poe","descriptor":"An insistent narrator, recurring sensations and tightly built suspense","skill":"styles/life-chapter-edgar-allan-poe/SKILL.md","reference":"references/edgar-allan-poe.md"},
+    {"id":"mary_shelley","display_name":"Mary Shelley","descriptor":"Layered testimony, ambitious care and responsibility for its consequences","skill":"styles/life-chapter-mary-shelley/SKILL.md","reference":"references/mary-shelley.md"},
+    {"id":"bram_stoker","display_name":"Bram Stoker","descriptor":"Dated fragments, corroborating witnesses and mounting unease","skill":"styles/life-chapter-bram-stoker/SKILL.md","reference":"references/bram-stoker.md"},
+    {"id":"robert_louis_stevenson","display_name":"Robert Louis Stevenson","descriptor":"Plainspoken adventure, physical choices and a late change of account","skill":"styles/life-chapter-robert-louis-stevenson/SKILL.md","reference":"references/robert-louis-stevenson.md"},
+    {"id":"oscar_wilde","display_name":"Oscar Wilde","descriptor":"Polished reversals, stylized dialogue and tenderness expressed through gifts","skill":"styles/life-chapter-oscar-wilde/SKILL.md","reference":"references/oscar-wilde.md"},
+    {"id":"arthur_conan_doyle","display_name":"Arthur Conan Doyle","descriptor":"An observant companion, fair-play clues and inference revealed through action","skill":"styles/life-chapter-arthur-conan-doyle/SKILL.md","reference":"references/arthur-conan-doyle.md"},
+    {"id":"h_g_wells","display_name":"H. G. Wells","descriptor":"A concrete thought experiment, provisional explanations and consequences seen at home","skill":"styles/life-chapter-h-g-wells/SKILL.md","reference":"references/h-g-wells.md"},
+    {"id":"jules_verne","display_name":"Jules Verne","descriptor":"Measured routes, ingenious workarounds and the pleasure of discovery","skill":"styles/life-chapter-jules-verne/SKILL.md","reference":"references/jules-verne.md"},
+    {"id":"victor_hugo","display_name":"Victor Hugo","descriptor":"Place as a witness, moral breadth and an act of mercy made tangible","skill":"styles/life-chapter-victor-hugo/SKILL.md","reference":"references/victor-hugo.md"},
+    {"id":"alexandre_dumas","display_name":"Alexandre Dumas","descriptor":"Serial momentum, spirited dialogue and delayed payoffs through alliance","skill":"styles/life-chapter-alexandre-dumas/SKILL.md","reference":"references/alexandre-dumas.md"},
+    {"id":"miguel_de_cervantes","display_name":"Miguel de Cervantes","descriptor":"Competing accounts, good-hearted delusion and adventures corrected by everyday things","skill":"styles/life-chapter-miguel-de-cervantes/SKILL.md","reference":"references/miguel-de-cervantes.md"},
+    {"id":"anton_chekhov","display_name":"Anton Chekhov","descriptor":"Quiet observation, withheld explanation and a small change that remains open","skill":"styles/life-chapter-anton-chekhov/SKILL.md","reference":"references/anton-chekhov.md"},
+    {"id":"fyodor_dostoevsky","display_name":"Fyodor Dostoevsky","descriptor":"Self-interrupting thought, competing motives and dialogue that forces a choice","skill":"styles/life-chapter-fyodor-dostoevsky/SKILL.md","reference":"references/fyodor-dostoevsky.md"},
+    {"id":"nikolai_gogol","display_name":"Nikolai Gogol","descriptor":"Bureaucratic comedy, serious treatment of absurdity and sudden human exposure","skill":"styles/life-chapter-nikolai-gogol/SKILL.md","reference":"references/nikolai-gogol.md"},
+    {"id":"franz_kafka","display_name":"Franz Kafka","descriptor":"Literal narration, incompatible rules and the uncertainty of belonging","skill":"styles/life-chapter-franz-kafka/SKILL.md","reference":"references/franz-kafka.md"},
+    {"id":"virginia_woolf","display_name":"Virginia Woolf","descriptor":"Associative consciousness, shared sensory cues and time folded into a present moment","skill":"styles/life-chapter-virginia-woolf/SKILL.md","reference":"references/virginia-woolf.md"},
+    {"id":"emily_bronte","display_name":"Emily Brontë","descriptor":"Compressed feeling, exposed landscapes and fierce attachment tempered by time","skill":"styles/life-chapter-emily-bronte/SKILL.md","reference":"references/emily-bronte.md"},
+    {"id":"charlotte_bronte","display_name":"Charlotte Brontë","descriptor":"Retrospective first person, room-scale observation and a self-respecting decision","skill":"styles/life-chapter-charlotte-bronte/SKILL.md","reference":"references/charlotte-bronte.md"},
+    {"id":"rabindranath_tagore","display_name":"Rabindranath Tagore","descriptor":"Lyrical domestic detail, recurring exchanges and affection shaped by distance","skill":"styles/life-chapter-rabindranath-tagore/SKILL.md","reference":"references/rabindranath-tagore.md"},
+    {"id":"lu_xun","display_name":"Lu Xun","descriptor":"Plainspoken social observation, uneasy repetition and the distance between record and experience","skill":"styles/life-chapter-lu-xun/SKILL.md","reference":"references/lu-xun.md"}
+  ]
+}
