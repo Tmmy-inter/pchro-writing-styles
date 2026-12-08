@@ -16,15 +16,15 @@ For tools that select a guide by ID, [catalog.json](catalog.json) lists the stab
 
 ## Find a style
 
-The 20 newer Shelf entries include a portrait. Select a thumbnail to see the larger image. [Portrait sources and credits](portraits/README.md)
+All 25 portraits match the images used in the Pchro Shelf. Select a thumbnail to see the larger image. [Portrait sources and credits](portraits/README.md)
 
 | Writer and guide | What to try | Sources |
 | --- | --- | --- |
-| [William Shakespeare](styles/life-chapter-shakespeare/SKILL.md) | Dramatic verse, extended imagery and emotional turns | [Reading notes](references/shakespeare.md) |
-| [Mark Twain](styles/life-chapter-mark-twain/SKILL.md) | Conversational mischief, deadpan humour and comic reversals | [Reading notes](references/mark-twain.md) |
-| [Leo Tolstoy](styles/life-chapter-tolstoy/SKILL.md) | Psychological depth, lived detail and the movement of time | [Reading notes](references/tolstoy.md) |
-| [Jane Austen](styles/life-chapter-jane-austen/SKILL.md) | Free indirect thought, social observation and measured irony | [Reading notes](references/jane-austen.md) |
-| [Charles Dickens](styles/life-chapter-charles-dickens/SKILL.md) | Vivid character, animated surroundings and warm comic humanity | [Reading notes](references/charles-dickens.md) |
+| <a href="portraits/shakespeare.jpg"><img src="portraits/shakespeare.jpg" width="56" alt="Portrait of William Shakespeare"></a><br> [William Shakespeare](styles/life-chapter-shakespeare/SKILL.md) | Dramatic verse, extended imagery and emotional turns | [Reading notes](references/shakespeare.md) |
+| <a href="portraits/mark_twain.jpg"><img src="portraits/mark_twain.jpg" width="56" alt="Portrait of Mark Twain"></a><br> [Mark Twain](styles/life-chapter-mark-twain/SKILL.md) | Conversational mischief, deadpan humour and comic reversals | [Reading notes](references/mark-twain.md) |
+| <a href="portraits/tolstoy.jpg"><img src="portraits/tolstoy.jpg" width="56" alt="Portrait of Leo Tolstoy"></a><br> [Leo Tolstoy](styles/life-chapter-tolstoy/SKILL.md) | Psychological depth, lived detail and the movement of time | [Reading notes](references/tolstoy.md) |
+| <a href="portraits/jane_austen.jpg"><img src="portraits/jane_austen.jpg" width="56" alt="Portrait of Jane Austen"></a><br> [Jane Austen](styles/life-chapter-jane-austen/SKILL.md) | Free indirect thought, social observation and measured irony | [Reading notes](references/jane-austen.md) |
+| <a href="portraits/charles_dickens.jpg"><img src="portraits/charles_dickens.jpg" width="56" alt="Portrait of Charles Dickens"></a><br> [Charles Dickens](styles/life-chapter-charles-dickens/SKILL.md) | Vivid character, animated surroundings and warm comic humanity | [Reading notes](references/charles-dickens.md) |
 | <a href="portraits/edgar_allan_poe.jpg"><img src="portraits/edgar_allan_poe.jpg" width="56" alt="Portrait of Edgar Allan Poe"></a><br> [Edgar Allan Poe](styles/life-chapter-edgar-allan-poe/SKILL.md) | An insistent narrator, recurring sensations and tightly built suspense | [Reading notes](references/edgar-allan-poe.md) |
 | <a href="portraits/mary_shelley.jpg"><img src="portraits/mary_shelley.jpg" width="56" alt="Portrait of Mary Shelley"></a><br> [Mary Shelley](styles/life-chapter-mary-shelley/SKILL.md) | Layered testimony, ambitious care and responsibility for its consequences | [Reading notes](references/mary-shelley.md) |
 | <a href="portraits/bram_stoker.jpg"><img src="portraits/bram_stoker.jpg" width="56" alt="Portrait of Bram Stoker"></a><br> [Bram Stoker](styles/life-chapter-bram-stoker/SKILL.md) | Dated fragments, corroborating witnesses and mounting unease | [Reading notes](references/bram-stoker.md) |

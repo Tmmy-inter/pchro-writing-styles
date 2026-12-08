@@ -1,11 +1,16 @@
 # Pchro Shelf portrait credits
 
-These 20 images appear in the Pchro Shelf and in the [writing style catalog](../README.md#find-a-style). The source records identify the images as public domain. Pchro cropped the source images and exported them as JPEGs. The writing guides have a separate CC BY 4.0 license.
+These 25 images appear in the Pchro Shelf and in the [writing style catalog](../README.md#find-a-style). The source records identify the images as public domain. The JPEGs here are the same files bundled in the app. The writing guides have a separate CC BY 4.0 license.
 
 The Cervantes image is a posthumous engraving published in 1742. The portraits of Emily and Charlotte Brontë are details from a family painting by their brother Branwell.
 
 | Portrait | Artist or archive credit | Original and rights |
 | --- | --- | --- |
+| [William Shakespeare](shakespeare.jpg) | Attributed to John Taylor | [Source and rights statement](https://commons.wikimedia.org/wiki/File:Shakespeare.jpg) |
+| [Mark Twain](mark_twain.jpg) | Mathew Brady | [Source and rights statement](https://commons.wikimedia.org/wiki/File:Mark_Twain,_Brady-Handy_photo_portrait,_Feb_7,_1871,_cropped.jpg) |
+| [Leo Tolstoy](tolstoy.jpg) | Sergei Prokudin-Gorskii | [Source and rights statement](https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg) |
+| [Jane Austen](jane_austen.jpg) | Cassandra Austen | [Source and rights statement](https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg) |
+| [Charles Dickens](charles_dickens.jpg) | Jeremiah Gurney | [Source and rights statement](https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg) |
 | [Edgar Allan Poe](edgar_allan_poe.jpg) | Photographer unknown. Restoration by Yann Forget and Adam Cuerden. | [Source and rights statement](https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg) |
 | [Mary Shelley](mary_shelley.jpg) | Richard Rothwell | [Source and rights statement](https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_Shelley_Rothwell.tif) |
 | [Bram Stoker](bram_stoker.jpg) | unidentified photographer | [Source and rights statement](https://commons.wikimedia.org/wiki/File:Bram_Stoker_1906.jpg) |

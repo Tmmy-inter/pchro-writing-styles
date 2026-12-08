@@ -12,15 +12,15 @@ Pchro 是 AIfRev LAB 开发的 iOS 宠物记忆 App。这套开放写作指南�
 
 ## 25 位作家
 
-新增的 20 位作家配有与 Pchro 书架相同的肖像。点缩略图可以查看大图。[肖像来源与署名](portraits/README.md)
+目录中的 25 张作家肖像均取自 Pchro 书架。点缩略图可以查看大图。[肖像来源与署名](portraits/README.md)
 
 | 写作指南 | 英文目录名 | 阅读笔记 |
 | --- | --- | --- |
-| [威廉·莎士比亚](styles/life-chapter-shakespeare/SKILL.md) | William Shakespeare | [作品与技法](references/shakespeare.md) |
-| [马克·吐温](styles/life-chapter-mark-twain/SKILL.md) | Mark Twain | [作品与技法](references/mark-twain.md) |
-| [列夫·托尔斯泰](styles/life-chapter-tolstoy/SKILL.md) | Leo Tolstoy | [作品与技法](references/tolstoy.md) |
-| [简·奥斯汀](styles/life-chapter-jane-austen/SKILL.md) | Jane Austen | [作品与技法](references/jane-austen.md) |
-| [查尔斯·狄更斯](styles/life-chapter-charles-dickens/SKILL.md) | Charles Dickens | [作品与技法](references/charles-dickens.md) |
+| <a href="portraits/shakespeare.jpg"><img src="portraits/shakespeare.jpg" width="56" alt="威廉·莎士比亚的肖像"></a><br> [威廉·莎士比亚](styles/life-chapter-shakespeare/SKILL.md) | William Shakespeare | [作品与技法](references/shakespeare.md) |
+| <a href="portraits/mark_twain.jpg"><img src="portraits/mark_twain.jpg" width="56" alt="马克·吐温的肖像"></a><br> [马克·吐温](styles/life-chapter-mark-twain/SKILL.md) | Mark Twain | [作品与技法](references/mark-twain.md) |
+| <a href="portraits/tolstoy.jpg"><img src="portraits/tolstoy.jpg" width="56" alt="列夫·托尔斯泰的肖像"></a><br> [列夫·托尔斯泰](styles/life-chapter-tolstoy/SKILL.md) | Leo Tolstoy | [作品与技法](references/tolstoy.md) |
+| <a href="portraits/jane_austen.jpg"><img src="portraits/jane_austen.jpg" width="56" alt="简·奥斯汀的肖像"></a><br> [简·奥斯汀](styles/life-chapter-jane-austen/SKILL.md) | Jane Austen | [作品与技法](references/jane-austen.md) |
+| <a href="portraits/charles_dickens.jpg"><img src="portraits/charles_dickens.jpg" width="56" alt="查尔斯·狄更斯的肖像"></a><br> [查尔斯·狄更斯](styles/life-chapter-charles-dickens/SKILL.md) | Charles Dickens | [作品与技法](references/charles-dickens.md) |
 | <a href="portraits/edgar_allan_poe.jpg"><img src="portraits/edgar_allan_poe.jpg" width="56" alt="埃德加·爱伦·坡的肖像"></a><br> [埃德加·爱伦·坡](styles/life-chapter-edgar-allan-poe/SKILL.md) | Edgar Allan Poe | [作品与技法](references/edgar-allan-poe.md) |
 | <a href="portraits/mary_shelley.jpg"><img src="portraits/mary_shelley.jpg" width="56" alt="玛丽·雪莱的肖像"></a><br> [玛丽·雪莱](styles/life-chapter-mary-shelley/SKILL.md) | Mary Shelley | [作品与技法](references/mary-shelley.md) |
 | <a href="portraits/bram_stoker.jpg"><img src="portraits/bram_stoker.jpg" width="56" alt="布拉姆·斯托克的肖像"></a><br> [布拉姆·斯托克](styles/life-chapter-bram-stoker/SKILL.md) | Bram Stoker | [作品与技法](references/bram-stoker.md) |
